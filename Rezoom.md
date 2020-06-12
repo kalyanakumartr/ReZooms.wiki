@@ -149,7 +149,9 @@ Create an Email Property from the customer’s Account Id, this email will be us
 
 
 
-Process Flow Diagram:
+
+
+Process Flow Diagram for Rezoom:
 
 
 
